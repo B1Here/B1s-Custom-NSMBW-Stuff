@@ -1,0 +1,4 @@
+  <sprite id="535" name="Shy Crab" notes="A small, shy crab that will hide if the player gets too close to it." files="crab.arc">
+      <value nybble="11.2-11.4" start="2" title="Distance" comment="The total distance the crab will move horizontally."/>
+      <dualbox nybble="11.1" title1="Starts going left" title2="Starts going right" comment="This determines the direction the crab will move first."/>
+  </sprite> <!-- #535: Shy Crab -->
